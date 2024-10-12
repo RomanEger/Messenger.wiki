@@ -1,1 +1,1 @@
-Welcome to the Messenger- wiki!
+Welcome to the Messenger wiki!
